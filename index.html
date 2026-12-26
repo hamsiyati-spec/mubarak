@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مبارك بن سالم بن حميد المقبالي | سيرة علمية وآثار حافلة</title>
+  <meta name="description" content="سيرة القاضي الفقيه الشيخ مبارك بن سالم بن حميد المقبالي (1905–1990م) — نسخة رقمية تفاعلية متوسطة موسّعة." />
+  <meta property="og:title" content="مبارك بن سالم بن حميد المقبالي | سيرة علمية وآثار حافلة" />
+  <meta property="og:description" content="سيرة علمية وآثار حافلة: جمع مادته هلال بن مبارك المقبالي، واعتنى بضبطه وإخراجه طالب بن مبارك المقبالي." />
+  <meta property="og:image" content="image_31efc6.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f1e7;
+      --bg-alt: #ede4d3;
+      --card: #fffdf9;
+      --ink: #2b241d;
+      --ink-soft: #5c4e3f;
+      --accent: #7a4b2a;
+      --accent-dark: #4f2f18;
+      --gold: #b58c4b;
+      --border: #dfd3be;
+      --shadow: 0 10px 30px rgba(43, 36, 29, 0.08);
+      --font-body: 'Amiri', Georgia, serif;
+      --font-ui: 'Tajawal', sans-serif;
+      --base-size: 19px;
+    }
+
+    body.dark {
+      --bg: #181410;
+      --bg-alt: #211b15;
+      --card: #272019;
+      --ink: #f1e8da;
+      --ink-soft: #c9b9a3;
+      --accent: #d4a36a;
+      --accent-dark: #f0c994;
+      --gold: #c99d57;
+      --border: #3d3328;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: var(--base-size);
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      line-height: 1.95;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Progress Bar */
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 4px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold), var(--accent));
+      z-index: 1000;
+      transition: width 0.1s linear;
+    }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(246, 241, 231, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.6rem 1rem;
+    }
+    body.dark .topbar {
+      background: rgba(24, 20, 16, 0.92);
+    }
+    .topbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-family: var(--font-ui);
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--accent-dark);
+      text-decoration: none;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .btn-ctrl {
+      font-family: var(--font-ui);
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: var(--card);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.32rem 0.6rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .btn-ctrl:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .btn-share {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .btn-share:hover {
+      background: var(--accent-dark);
+      color: #fff;
+    }
+
+    /* Hero */
+    .hero {
+      background:
+        radial-gradient(circle at 20% 20%, rgba(181, 140, 75, 0.14), transparent 50%),
+        linear-gradient(180deg, var(--bg-alt), var(--bg));
+      border-bottom: 1px solid var(--border);
+      padding: 3rem 1.25rem 2.5rem;
+    }
+    .hero-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2.2rem;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      font-family: var(--font-ui);
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(181, 140, 75, 0.18);
+      color: var(--accent-dark);
+      border: 1px solid var(--gold);
+      padding: 0.28rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-size: 2.1rem;
+      line-height: 1.45;
+      color: var(--accent-dark);
+      margin-bottom: 0.6rem;
+    }
+    .hero-subtitle {
+      font-family: var(--font-ui);
+      font-size: 1rem;
+      color: var(--ink-soft);
+      margin-bottom: 1.2rem;
+      font-weight: 500;
+    }
+    .hero-meta {
+      font-family: var(--font-ui);
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+      border-right: 3px solid var(--gold);
+      padding-right: 0.9rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+    .hero-cta {
+      display: inline-block;
+      font-family: var(--font-ui);
+      font-weight: 700;
+      font-size: 0.9rem;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.65rem 1.4rem;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .hero-cta:hover {
+      background: var(--accent-dark);
+      transform: translateY(-2px);
+    }
+    .cover-wrap {
+      text-align: center;
+    }
+    .cover-img {
+      width: 100%;
+      max-width: 310px;
+      border-radius: 14px;
+      border: 4px solid var(--card);
+      box-shadow: 0 18px 40px rgba(43, 36, 29, 0.22);
+      cursor: zoom-in;
+      transition: transform 0.3s ease;
+    }
+    .cover-img:hover {
+      transform: scale(1.02);
+    }
+
+    /* TOC Strip */
+    .toc-wrap {
+      max-width: 960px;
+      margin: 1.5rem auto 0;
+      padding: 0 1.25rem;
+    }
+    .toc {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding-bottom: 0.5rem;
+      scrollbar-width: thin;
+    }
+    .toc a {
+      flex: 0 0 auto;
+      font-family: var(--font-ui);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--ink-soft);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+    .toc a:hover {
+      color: var(--accent-dark);
+      border-color: var(--accent);
+      background: var(--bg-alt);
+    }
+
+    /* Main Content */
+    main {
+      max-width: 820px;
+      margin: 1.5rem auto 3rem;
+      padding: 0 1.25rem;
+    }
+
+    section.chapter {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem 1.8rem;
+      margin-bottom: 1.8rem;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    section.chapter.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .chapter-label {
+      font-family: var(--font-ui);
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.3px;
+      margin-bottom: 0.25rem;
+    }
+    h2 {
+      font-size: 1.48rem;
+      color: var(--accent-dark);
+      border-bottom: 2px solid var(--bg-alt);
+      padding-bottom: 0.55rem;
+      margin-bottom: 1.15rem;
+    }
+    h3 {
+      font-family: var(--font-ui);
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 1.35rem 0 0.5rem;
+    }
+    p {
+      margin-bottom: 0.95rem;
+      text-align: justify;
+    }
+
+    /* Quotes */
+    blockquote {
+      background: var(--bg);
+      border-right: 4px solid var(--gold);
+      padding: 0.95rem 1.2rem;
+      border-radius: 10px 0 0 10px;
+      margin: 1.15rem 0;
+      color: var(--ink);
+      font-size: 0.98rem;
+    }
+    blockquote .q-author {
+      display: block;
+      font-family: var(--font-ui);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-top: 0.45rem;
+    }
+
+    /* Figures / Images */
+    figure.photo-card {
+      margin: 1.4rem 0;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.75rem;
+      text-align: center;
+    }
+    figure.photo-card img {
+      width: 100%;
+      max-height: 460px;
+      object-fit: contain;
+      border-radius: 8px;
+      cursor: zoom-in;
+      display: block;
+      margin: 0 auto;
+    }
+    figure.photo-card figcaption {
+      font-family: var(--font-ui);
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+      margin-top: 0.55rem;
+      line-height: 1.6;
+    }
+
+    /* Timeline */
+    .timeline {
+      border-right: 2px solid var(--gold);
+      padding-right: 1.2rem;
+      margin: 1rem 0 0.5rem;
+    }
+    .tl-item {
+      position: relative;
+      margin-bottom: 1.1rem;
+    }
+    .tl-item::before {
+      content: '';
+      position: absolute;
+      right: -1.56rem;
+      top: 0.55rem;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--card);
+    }
+    .tl-date {
+      font-family: var(--font-ui);
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    /* Correspondence cards with integrated manuscript image */
+    .letter-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem 1.2rem;
+      margin: 1.2rem 0;
+    }
+    .letter-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-family: var(--font-ui);
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--accent-dark);
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 0.45rem;
+      margin-bottom: 0.7rem;
+    }
+    .letter-year {
+      background: var(--gold);
+      color: #fff;
+      font-size: 0.72rem;
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+    }
+
+    /* Grid cards for Aflaj / villages */
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.9rem;
+      margin: 1rem 0;
+    }
+    .mini-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+    }
+    .mini-card h4 {
+      font-family: var(--font-ui);
+      font-size: 0.92rem;
+      color: var(--accent-dark);
+      margin-bottom: 0.35rem;
+    }
+    .mini-card p {
+      font-size: 0.9rem;
+      line-height: 1.75;
+      margin-bottom: 0;
+      text-align: right;
+    }
+
+    /* Poetry */
+    .poem {
+      text-align: center;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.2rem 1rem;
+      margin: 1.1rem 0;
+      font-size: 1rem;
+      line-height: 2.1;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem 1.25rem 3rem;
+      border-top: 1px solid var(--border);
+      background: var(--bg-alt);
+      font-family: var(--font-ui);
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+      line-height: 1.9;
+    }
+    footer strong {
+      color: var(--accent-dark);
+    }
+
+    /* Lightbox */
+    #lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 14, 10, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 1.2rem;
+      z-index: 2000;
+      cursor: zoom-out;
+    }
+    #lightbox.open {
+      display: flex;
+    }
+    #lightbox img {
+      max-width: 95vw;
+      max-height: 82vh;
+      border-radius: 10px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    }
+    #lightbox-caption {
+      font-family: var(--font-ui);
+      font-size: 0.85rem;
+      color: #f1e8da;
+      margin-top: 0.8rem;
+      text-align: center;
+    }
+
+    /* Mobile */
+    @media (max-width: 760px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero-meta {
+        border-right: none;
+        border-top: 2px solid var(--gold);
+        padding-right: 0;
+        padding-top: 0.8rem;
+      }
+      .cover-img {
+        max-width: 240px;
+      }
+      section.chapter {
+        padding: 1.4rem 1.15rem;
+      }
+      .hero h1 {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">سيرة الشيخ مبارك بن سالم المقبالي</a>
+      <div class="controls">
+        <button class="btn-ctrl" id="font-dec" title="تصغير الخط">A-</button>
+        <button class="btn-ctrl" id="font-inc" title="تكبير الخط">A+</button>
+        <button class="btn-ctrl" id="theme-toggle" title="الوضع الليلي">وضع ليلي</button>
+        <button class="btn-ctrl btn-share" id="share-btn" title="مشاركة الرابط">مشاركة</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">سيرة علمية وآثار حافلة • 1905–1990م</span>
+        <h1>القاضي الفقيه الشيخ مبارك بن سالم بن حميد المقبالي</h1>
+        <p class="hero-subtitle">نسخة رقمية تفاعلية متوسطة موسّعة من الكتاب المطبوع (طبعة 2025م)</p>
+        <div class="hero-meta">
+          جمع مادته: <strong>هلال بن مبارك بن سالم المقبالي</strong><br />
+          اعتنى بضبطه وإخراجه: <strong>طالب بن مبارك بن سالم المقبالي</strong><br />
+          الناشر: <strong>مكتبة بين السطور للنشر والتوزيع</strong> (ردمك: 9789999208536)
+        </div>
+        <a href="#intro" class="hero-cta">ابدأ القراءة ←</a>
+      </div>
+      <div class="cover-wrap">
+        <img src="image_31efc6.jpg" alt="غلاف كتاب مبارك بن سالم بن حميد المقبالي" class="cover-img lightbox-trigger" data-caption="غلاف الكتاب: مبارك بن سالم بن حميد المقبالي — سيرة علمية وآثار حافلة" />
+      </div>
+    </div>
+  </section>
+
+  <nav class="toc-wrap" aria-label="فهرس الفصول">
+    <div class="toc">
+      <a href="#intro">بطاقة الكتاب والتقريظ</a>
+      <a href="#life">النشأة والهجرة</a>
+      <a href="#judiciary">المسيرة القضائية</a>
+      <a href="#daily">الحياة اليومية والرحلات</a>
+      <a href="#letters">المراسلات والوثائق</a>
+      <a href="#fatwas">الفتاوى والخطبة</a>
+      <a href="#library">المكتبة ورسالة الرستاق</a>
+      <a href="#closing">الخاتمة والوفاة</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Chapter 1 -->
+    <section class="chapter" id="intro">
+      <div class="chapter-label">الفصل الأول</div>
+      <h2>ترجمة موجزة وتقريظ الكتاب</h2>
+      <p>
+        هو القاضي الفقيه الشيخ <strong>مبارك بن سالم بن حميد بن حمود بن سعيد المقبالي</strong>، وُلد ببلدة «النزوح» في وادي بني هني من أعمال ولاية الرستاق يوم السبت 23 رجب 1323هـ الموافق 23 سبتمبر 1905م، وتوفي عصر يوم الجمعة 27 رجب 1410هـ الموافق 23 فبراير 1990م بمستشفى الرستاق القديم بـ «بيت القرن».
+      </p>
+      <figure class="photo-card">
+        <img src="portrait-mubarak.jpg" alt="القاضي الفقيه الشيخ مبارك بن سالم بن حميد المقبالي" class="lightbox-trigger" data-caption="القاضي الفقيه الشيخ مبارك بن سالم بن حميد المقبالي (1323–1410هـ / 1905–1990م)" />
+        <figcaption>القاضي الفقيه الشيخ مبارك بن سالم بن حميد المقبالي (رحمه الله).</figcaption>
+      </figure>
+      <h3>من تقريظ الشيخ محمد بن عبد الله السيفي</h3>
+      <p>
+        وصف الشيخ أبو محبوب محمد بن عبد الله السيفي (نزوى – ضوت، 30 ذي الحجة 1442هـ) هذا الكتاب بأنه «طريق من طرق البر بوالده والصدقة الجارية»، مؤكداً أن الشيخ مبارك من الشخصيات المغمورة لدى الأجيال مع كونه «قامة من قامات العلم، وفقيه من الفقهاء الذين يشار إليهم بالبنان»، مستشهداً بثناء كبار العلماء عليه:
+      </p>
+      <blockquote>
+        «فإن هناك أموال متعلمين، وأنت من أحقهم.»
+        <span class="q-author">— الإمام محمد بن عبد الله الخليلي</span>
+      </blockquote>
+      <blockquote>
+        «أيها الشيخ العزيز الفاضل الأخ الفقيه الدراكة – قاضي الرستاق – مبارك بن سالم المقبالي... إني لك موافق ورأيي لرأيك مطابق، والإمام الخليلي رحمه الله قد مال إلى هذا الرأي قولاً وعملاً فلا تبغِ به بدلاً.»
+        <span class="q-author">— العلامة إبراهيم بن سعيد العبري</span>
+      </blockquote>
+      <p>
+        وقد بيّن الأستاذ طالب بن مبارك المقبالي في مقدمته أن أخاه <strong>هلال بن مبارك</strong> هو الذي بدأ المشروع وجمع معظم البيانات وأعاد نسخ الفتاوى والمراسلات الأصلية، ثم تولى هو منذ مطلع 1443هـ التنسيق والضبط والإخراج وإضافة التقاريظ والصور والشواهد، مع المراجعة اللغوية للأستاذ الدكتور محمد عزيز عبد المقصود.
+      </p>
+    </section>
+
+    <!-- Chapter 2 -->
+    <section class="chapter" id="life">
+      <div class="chapter-label">الفصل الثاني</div>
+      <h2>النشأة والهجرة إلى الرستاق في طلب العلم</h2>
+      <p>
+        نشأ الشيخ مبارك ببلدة النزوح وتعلم القراءة والكتابة والقرآن الكريم على يد والده <strong>الشيخ سالم بن حميد المقبالي</strong>، الذي كان شديد الورع والتقوى ومسؤولاً عن أوقاف بلدة النزوح. ومن دقته أنه رحل إلى نزوى ليسأل الإمام الخليلي عن حكم بيع ما فضل من طعام الضيافة وإعادة قيمته في مال الوقف، فأعجب الإمام بصنيعه وأقره عليه.
+      </p>
+      <p>
+        ولما بلغ السادسة عشرة من عمره، استأذن والديه في الهجرة إلى مدينة الرستاق لطلب العلم، فزوّده والده بالنقود والملابس والزاد واصطحبه إلى والي الرستاق السيد هلال بن علي البوسعيدي والقاضي العلامة سعيد بن أحمد الكندي، فأسكناه بمحلة «الحوش» في فناء قلعة الرستاق.
+      </p>
+      <figure class="photo-card">
+        <img src="rustaq-castle.jpg" alt="قلعة الرستاق" class="lightbox-trigger" data-caption="قلعة الرستاق — موطن طلب العلم ومجلس القضاء" />
+        <figcaption>قلعة الرستاق، حيث سكن الشيخ مبارك بمحلة «الحوش» وتلقى العلم وعمل في مجلس القضاء.</figcaption>
+      </figure>
+      <h3>شيوخه ومجالس العلم</h3>
+      <p>
+        جمع الشيخ مبارك بين علوم الشريعة وعلوم العربية في برنامج يومي دؤوب:
+      </p>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">صباحاً — جامع علاية الرستاق</div>
+          يدرس النحو والصرف والأدب والبلاغة على يد شيخ البيان <strong>محمد بن شيخان بن خلفان السالمي</strong> برفقة زميليه الشيخ محمد بن حمد الزاملي والشيخ سليمان بن مهنا السالمي.
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">عصراً وليلاً — سبلة الشيخ سعيد بن أحمد الكندي</div>
+          يدرس الفقه والمعاملات والأحكام في كتب كبرى مثل <em>قاموس الشريعة</em> (90 جزءاً) و<em>بيان الشرع</em> (71 جزءاً) و<em>شرح النيل</em> (10 أجزاء)، وكان يستعير الأجزاء تباعاً من مكتبة الشيخ خميس بن سعيد الشقصي.
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">الانتقال إلى بيت الوسطى — محلة بيت القرن</div>
+          بعد حريق وقع قرب سكنه عام 1362هـ، سافر إلى نزوى مستأذناً الإمام الخليلي في الانتقال إليها، فأشار عليه الإمام بالبقاء في الرستاق ووهبه «بيت الوسطى» بمحلة بيت القرن تثبيتاً له وتشجيعاً.
+        </div>
+      </div>
+      <figure class="photo-card">
+        <img src="bayt-al-wusta.jpg" alt="بيت الوسطى في محلة بيت القرن" class="lightbox-trigger" data-caption="بيت الوسطى بمحلة بيت القرن — الدار التي وهبها الإمام الخليلي للشيخ مبارك" />
+        <figcaption>بيت الوسطى بمحلة بيت القرن بالرستاق، حيث سكن الشيخ وأسرته واحتضن مجلسه العلمي ومكتبته.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Chapter 3 -->
+    <section class="chapter" id="judiciary">
+      <div class="chapter-label">الفصل الثالث</div>
+      <h2>الأعمال المهنية والمسيرة القضائية</h2>
+      <p>
+        لم يعتمد الشيخ مبارك كلياً على إعالة والديه؛ فمارس <strong>نسخ الكتب وتجليدها</strong>، وكلفته الحكومة بـ<strong>كتابة الصكوك الشرعية</strong> في سوق الرستاق بين الظهر والعصر. ولثقتها في أمانته وضبطه، تولى <strong>وكالة مساجد عيني وبيت القرن</strong> و<strong>وكالة أموال الأيتام والغياب</strong>، ثم تنازل عن الوكالات وكتابة الصكوك حين تقلّد القضاء ليتفرغ له تماماً.
+      </p>
+      <h3>القضاء في عهد أربعة حكام</h3>
+      <p>
+        عمل الشيخ مبارك قاضياً قرابة أربعين عاماً في عهد أربعة حكام: الإمام محمد بن عبد الله الخليلي، والإمام غالب بن علي الهنائي، والسلطان سعيد بن تيمور، والسلطان قابوس بن سعيد. واستمر قاضياً بالرستاق حتى عام 1972م، ثم تنقل بين عدة ولايات:
+      </p>
+      <div class="grid-cards">
+        <div class="mini-card">
+          <h4>صحم</h4>
+          <p>مكث بها قرابة ست سنوات.</p>
+        </div>
+        <div class="mini-card">
+          <h4>الخابورة</h4>
+          <p>مكث بها قرابة خمس سنوات.</p>
+        </div>
+        <div class="mini-card">
+          <h4>صحار</h4>
+          <p>عمل بها فترة وجيزة.</p>
+        </div>
+        <div class="mini-card">
+          <h4>السويق</h4>
+          <p>مكث بها قرابة ست سنوات.</p>
+        </div>
+        <div class="mini-card">
+          <h4>العوابي ثم الرستاق</h4>
+          <p>عاد إلى الرستاق قبل إحالته إلى التقاعد.</p>
+        </div>
+        <div class="mini-card">
+          <h4>محكمة الاستئناف</h4>
+          <p>عُيّن عضواً غير دائم في عهد السلطان قابوس للنظر في القضايا الكبرى.</p>
+        </div>
+      </div>
+      <p>
+        وكان يُنتدب لحل القضايا المستعصية؛ ومن آخرها في عهد السلطان سعيد بن تيمور قضية «وادي المنتق» عام 1968م، حين بعثه ناظر الشؤون الداخلية السيد أحمد بن إبراهيم إلى نزوى للمشاركة في الصلح بين القبائل.
+      </p>
+    </section>
+
+    <!-- Chapter 4 -->
+    <section class="chapter" id="daily">
+      <div class="chapter-label">الفصل الرابع</div>
+      <h2>الحياة اليومية والرحلات العلمية إلى نزوى</h2>
+      <p>
+        كان يوم الشيخ مبارك مثالاً في الانضباط والبركة: يبدأ بالتهجد وصلاة الفجر وحلقة تلاوة القرآن، ثم الإفطار مع الضيوف الذين لا يكاد يخلو منهم مجلسه، ثم التوجه إلى قلعة الرستاق لمجلس القضاء صباحاً، وبعد العصر تحت شجرة الصبار (التمر الهندي) خارج باب الحصن تسهيلاً لكبار السن.
+      </p>
+      <p>
+        وبعد صلاة المغرب والعشاء كانت تُقام <strong>الحلقة التعليمية بمسجد الوسطى</strong>، يتناوب فيها الطلاب قراءة الكتب الفقهية والتاريخية والأدبية وتناقش كل فقرة إعراباً وصرفاً ومعنى، ثم تستكمل القراءة والمذاكرة في مجلس الشيخ مبارك حتى انصراف أهل المحلة.
+      </p>
+      <h3>الرحلات الجماعية إلى الإمام الخليلي</h3>
+      <p>
+        اعتاد الشيخ مبارك مع زملائه الشيخ محمد بن حمد الزاملي والشيخ سليمان بن مهنا السالمي وآل اللمكي وغيرهم القيام برحلات جماعية إلى <strong>نزوى</strong> عبر الجبل الأخضر أو وادي بني خروص، يمكثون فيها قرابة شهر لملازمة الإمام الخليلي، فيتعلمون منه تطبيق الأحكام الشرعية والسياسة العملية، ويتباحثون مع العلماء الوافدين من مختلف الولايات. وقد اشتهر الإمام بتواضعه حتى إنه كان يهيئ القهوة بيديه ويقدمها للطلبة مع الحلوى وهم منشغلون بمطالعة كتبهم.
+      </p>
+      <figure class="photo-card">
+        <img src="bayada-circle.jpg" alt="حلقة علمية بجامع البياضة" class="lightbox-trigger" data-caption="حلقة علمية في جامع البياضة بالرستاق يظهر فيها طالب بن مبارك المقبالي مع عدد من المشايخ والطلبة" />
+        <figcaption>مشهد من حلقات العلم بجامع البياضة بقلعة الرستاق.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Chapter 5: Letters + Integrated Manuscripts -->
+    <section class="chapter" id="letters">
+      <div class="chapter-label">الفصل الخامس</div>
+      <h2>المراسلات العلمية ونماذج المخطوطات والوثائق</h2>
+      <p>
+        حفظت لنا أوراق الشيخ مبارك شبكة واسعة من المراسلات العلمية والقضائية والاجتماعية مع أئمة عصره وقضاته. وقد دُمجت هنا صور المخطوطات الأصلية مباشرة مع مضمون كل رسالة لتيسير القراءة والمطابقة (يمكن النقر على أي وثيقة لتكبيرها).
+      </p>
+
+      <div class="letter-card">
+        <div class="letter-head">
+          <span>من الإمام محمد بن عبد الله الخليلي إلى الشيخ مبارك بن سالم المقبالي</span>
+          <span class="letter-year">1366هـ / 1367هـ</span>
+        </div>
+        <p>
+          تتناول مراسلات الإمام الخليلي للشيخ مبارك شؤوناً علمية ومالية، منها تأكيده لمكانة الشيخ العلمية واستحقاقه من أموال المتعلمين، وحرصه على حفظ أصول بيت المال في بستان «العزاب» بالرستاق.
+        </p>
+        <figure class="photo-card">
+          <img src="letter-1366.jpg" alt="رسالة الإمام محمد بن عبد الله الخليلي مؤرخة 1366هـ" class="lightbox-trigger" data-caption="رسالة من الإمام محمد بن عبد الله الخليلي إلى الشيخ مبارك بن سالم المقبالي مؤرخة 1366هـ" />
+          <figcaption>الأصل المخطوط لرسالة الإمام الخليلي إلى الشيخ مبارك (1366هـ).</figcaption>
+        </figure>
+      </div>
+
+      <div class="letter-card">
+        <div class="letter-head">
+          <span>من الإمام غالب بن علي الهنائي إلى المشايخ مبارك وناصر وإخوانهم</span>
+          <span class="letter-year">20 شعبان 1373هـ</span>
+        </div>
+        <p>
+          رسالة يطلب فيها حضور حساب الإخوة في أمر بيت مال المسلمين ومراجعته شهرياً لأنه أضبط، مما يعكس الثقة الإدارية والمالية التي حظي بها الشيخ مبارك ورفاقه.
+        </p>
+        <figure class="photo-card">
+          <img src="letter-1373.jpg" alt="رسالة الشيخ غالب بن علي الهنائي مؤرخة 1373هـ" class="lightbox-trigger" data-caption="رسالة من الشيخ غالب بن علي الهنائي إلى المشايخ مبارك بن سالم وناصر بن راشد وإخوانهم المتعلمين مؤرخة 1373هـ" />
+          <figcaption>الأصل المخطوط لرسالة الشيخ غالب بن علي الهنائي (1373هـ).</figcaption>
+        </figure>
+      </div>
+
+      <div class="letter-card">
+        <div class="letter-head">
+          <span>بين الشيخ مبارك بن سالم المقبالي والعلامة إبراهيم بن سعيد العبري (مسألة أسرية)</span>
+          <span class="letter-year">17 رجب 1388هـ</span>
+        </div>
+        <p>
+          رفع الشيخ مبارك للشيخ العبري قضية امرأة شابة أصيب زوجها بالجنون وغاب عنها نحو أربع سنوات، مبيناً ميله إلى رفع الضرر عنها عملاً بيسر الشريعة، فأجابه العلامة العبري موافقاً ومشيداً بنظره الفقهي ومستشهداً بميل الإمام الخليلي إلى هذا الرأي.
+        </p>
+        <figure class="photo-card">
+          <img src="letter-1388.jpg" alt="رسالة الشيخ مبارك إلى الشيخ إبراهيم بن سعيد العبري 1388هـ" class="lightbox-trigger" data-caption="رسالة من الشيخ مبارك بن سالم المقبالي إلى الشيخ إبراهيم بن سعيد العبري وجوابه عليها مؤرخة 1388هـ" />
+          <figcaption>الأصل المخطوط للمراسلة الفقهية وجواب الشيخ إبراهيم العبري (1388هـ).</figcaption>
+        </figure>
+      </div>
+
+      <div class="letter-card">
+        <div class="letter-head">
+          <span>بين الشيخ مبارك بن سالم المقبالي والعلامة إبراهيم بن سعيد العبري (مسألة مالية)</span>
+          <span class="letter-year">محرم 1391هـ</span>
+        </div>
+        <p>
+          استفتاه في مبلغ (120 قرشاً) محبوس منذ سنوات لغرماء تفرقوا وغابوا عن المفلس، فأفتى الشيخ العبري بجواز دفعها للمحتاج الفقير باعتبارها من الأموال المجهولة الأرباب مع تديّنه بأدائها إذا عُرف أصحابها وقدر على ذلك.
+        </p>
+        <figure class="photo-card">
+          <img src="letter-1391.jpg" alt="رسالة الشيخ مبارك إلى الشيخ إبراهيم بن سعيد العبري 1391هـ" class="lightbox-trigger" data-caption="رسالة من الشيخ مبارك بن سالم المقبالي إلى الشيخ إبراهيم بن سعيد العبري مؤرخة 1391هـ" />
+          <figcaption>الأصل المخطوط لرسالة الشيخ مبارك إلى الشيخ إبراهيم العبري (1391هـ).</figcaption>
+        </figure>
+      </div>
+
+      <p>
+        كما شملت مراسلاته رسائل لطيفة ومودة مع الشيخ خلفان بن جميل السيابي (1385هـ) حين وصلت تهنئتاه بعيدي الفطر والأضحى في يوم واحد، ومسألة تحويل المسجد عن أصله التي تداولها مع الشيخ ناصر بن راشد المنذري والشيخ خلفان السيابي.
+      </p>
+    </section>
+
+    <!-- Chapter 6 -->
+    <section class="chapter" id="fatwas">
+      <div class="chapter-label">الفصل السادس</div>
+      <h2>مختارات من الفتاوى وخطبة حملة الحج (1401هـ)</h2>
+      <p>
+        عندما همّ الشيخ سالم بن حمد الحارثي بطباعة أجوبة الإمام الخليلي (طُبعت بدمشق عام 1385هـ / 1965م)، جمع الشيخ مبارك ما حفظه من أسئلته وأجوبتها، فغطت أبواب العقيدة والحديث والطهارة والصلاة والزكاة والحج والربا والنكاح والرضاع والبيوع. ومن أبرز ذلك:
+      </p>
+      <ul>
+        <li style="margin-right:1.2rem; margin-bottom:0.45rem;">الاكتفاء بالمسحة الواحدة للرأس في الوضوء، وقصر الصلاة بين وطنين تداخلت أميالهما (عن الشيخ ناصر الخروصي).</li>
+        <li style="margin-right:1.2rem; margin-bottom:0.45rem;">اعتماد المحاصصة في زكاة المال المسقي بالنهر تارة وبالزجر أخرى، واتحاد الجنس علةً في الربويات.</li>
+        <li style="margin-right:1.2rem; margin-bottom:0.45rem;">أجوبة أستاذه الشيخ سعيد بن أحمد الكندي على عشرة أسئلة حرّرها الشيخ مبارك بخطه وأملاها الشيخ سعيد على زهران بن محمد بن شيخان السالمي.</li>
+        <li style="margin-right:1.2rem; margin-bottom:0.45rem;">إجابات الشيخ مبارك نفسه في مسائل الآيات والصدقة والطلاق المعلّق والظهار (رمضان 1404هـ).</li>
+      </ul>
+      <h3>خطبته في الحملة العسكرية الأولى للحج (1401هـ)</h3>
+      <p>
+        اختير الشيخ مبارك مفتياً لقافلة الجيش في الحملة العسكرية الأولى إلى بيت الله الحرام عام 1401هـ، وكان ولده هلال مرشداً في القافلة، فألقى خطبة توجيهية بمعسكر المرتفعة بدأها بالتذكير بمكانة الحج، ثم وصّى الحجاج بالتوبة النصوح وردّ المظالم والديون وصلة الأرحام وتوديع الأهل بركعتين، وأذكار السفر والمنزل.
+      </p>
+    </section>
+
+    <!-- Chapter 7 -->
+    <section class="chapter" id="library">
+      <div class="chapter-label">الفصل السابع</div>
+      <h2>مكتبة الوالد ورسالته التاريخية في ولاية الرستاق</h2>
+      <p>
+        امتلك الشيخ مبارك مكتبة زاخرة بالمخطوطات والكتب النادرة زارها علماء من غرداية بالجزائر وأعجبوا بنفائسها. وقد أشار الكاتبان إلى أنها لم تعد تضم أصولها النادرة بعد أن نُقلت منها في ظروف استُبدلت فيها بمطبوعات حديثة؛ كما ذكر الأستاذ طالب أن المخطوطات المتبقية سُلّمت إلى <strong>هيئة الوثائق والمحفوظات الوطنية</strong> التي رممتها ورتبتها وأخذت منها نسخة لأرشيفها وأعادت الأصول محفوظة.
+      </p>
+      <h3>رسالة الرستاق (مسودة بطلب من الشيخ محمد بن عبد الله السالمي)</h3>
+      <p>
+        كتب الشيخ مبارك رسالة جغرافية وتاريخية موجزة عن مدينة الرستاق بطلب من الشيخ محمد بن عبد الله السالمي لتأليف كتاب <em>نهضة الأعيان بحرية عمان</em>. وقد وصفت المسودة حصن الرستاق وأبراجَه (برج الريح، وبرج الحديث، وبرج الشياطين) وجامع البياضة وسوق الرستاق القديم بأبوابه الأربعة، وأهم أفلاجها والبلدان التابعة لها:
+      </p>
+      <div class="grid-cards">
+        <div class="mini-card">
+          <h4>فلج الميسر</h4>
+          <p>أعظم أنهار الرستاق، ينقسم إلى جداول شتى تسقي الجنان والمقاصير في العلاية.</p>
+        </div>
+        <div class="mini-card">
+          <h4>فلج أبو ثعلب</h4>
+          <p>عذب خفيف الماء متوارٍ تحت جنان الميسر، ويمر بالصوالح وحجرة الشيخ والجبة وقصرى.</p>
+        </div>
+        <div class="mini-card">
+          <h4>فلج الحمام (عيني)</h4>
+          <p>يفور عذباً من تحت الأرض، وتُسقى به بساتين النخيل ومنها «المبسلي» المصدَّر للهند وإفريقية.</p>
+        </div>
+        <div class="mini-card">
+          <h4>الغشب والطيخة ووبل</h4>
+          <p>بلدان متداخلة الجنان ترويها أفلاج المحدث والمقام ووادي الفرعي.</p>
+        </div>
+        <div class="mini-card">
+          <h4>المزاحيط والوشيل وفلج الشراة</h4>
+          <p>قرى تاريخية ذات حصون وأفلاج عجيبة النحت والمجرى.</p>
+        </div>
+        <div class="mini-card">
+          <h4>الشبيكة والحزم</h4>
+          <p>تنتهي الرسالة بوصف قصر الحزم العظيم الذي أسسه الإمام سيف بن سلطان (قيد الأرض).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 8 -->
+    <section class="chapter" id="closing">
+      <div class="chapter-label">الفصل الثامن</div>
+      <h2>الوفاة والخاتمة</h2>
+      <p>
+        توفي القاضي الفقيه الشيخ مبارك بن سالم بن حميد المقبالي عصر يوم الجمعة 27 رجب 1410هـ الموافق 23 فبراير 1990م بمستشفى الرستاق القديم بـ «بيت القرن»، بعد حياة حافلة بالعلم والقضاء والإصلاح. وقد رثاه نجله طالب بقصيدة مؤثرة مطلعها:
+      </p>
+      <div class="poem">
+        شاءَ الإلهُ وحُكمُهُ فينا صَدَرْ &nbsp;&nbsp;***&nbsp;&nbsp; ربُّ البريّةِ شاءَ أمراً قد حضَرْ<br />
+        جاءَ النذيرُ لدارنا فحسبتُهُ &nbsp;&nbsp;***&nbsp;&nbsp; بالخيرِ بشَّرَ لا لحُزنٍ أو كَدَرْ<br />
+        أبكيكَ يا أبتي وكلّي حسرةٌ &nbsp;&nbsp;***&nbsp;&nbsp; فالدمعُ يذرفُ والفؤادُ قد انفطَرْ
+      </div>
+      <p>
+        وتُختتم هذه السيرة بالتأكيد على توخي الدقة في حفظ آثار الأعلام، والشكر للجهد الكبير الذي بذله هلال بن مبارك المقبالي في جمع المواد وتفريغ المخطوطات المتداخلة، وتوثيق تسليم المخطوطات الأصلية لهيئة الوثائق والمحفوظات الوطنية حفظاً لها للأجيال القادمة.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <strong>مبارك بن سالم بن حميد المقبالي — سيرة علمية وآثار حافلة</strong><br />
+      جمع مادته: هلال بن مبارك المقبالي • اعتنى بضبطه وإخراجه: طالب بن مبارك المقبالي<br />
+      حقوق الكتاب المطبوع محفوظة لدى <strong>مكتبة بين السطور للنشر والتوزيع</strong> (الطبعة الأولى 2025م • ردمك: 9789999208536)<br />
+      رحم الله الشيخ مبارك بن سالم المقبالي ونجله المعلم هلال بن مبارك المقبالي وأسكنهما فسيح جناته.
+    </p>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="معاينة الصورة">
+    <img id="lightbox-img" src="" alt="" />
+    <div id="lightbox-caption"></div>
+  </div>
+
+  <script>
+    // Progress Bar
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      document.getElementById('progress-bar').style.width = pct + '%';
+    });
+
+    // Scroll Reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('section.chapter').forEach(sec => observer.observe(sec));
+
+    // Font Size Controls
+    let baseSize = 19;
+    document.getElementById('font-inc').addEventListener('click', () => {
+      if (baseSize < 25) {
+        baseSize += 1.5;
+        document.documentElement.style.setProperty('--base-size', baseSize + 'px');
+      }
+    });
+    document.getElementById('font-dec').addEventListener('click', () => {
+      if (baseSize > 15) {
+        baseSize -= 1.5;
+        document.documentElement.style.setProperty('--base-size', baseSize + 'px');
+      }
+    });
+
+    // Dark Mode Toggle
+    const themeBtn = document.getElementById('theme-toggle');
+    themeBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      themeBtn.textContent = document.body.classList.contains('dark') ? 'وضع نهاري' : 'وضع ليلي';
+    });
+
+    // Share Button
+    document.getElementById('share-btn').addEventListener('click', async () => {
+      const shareData = {
+        title: 'سيرة القاضي الفقيه الشيخ مبارك بن سالم المقبالي',
+        text: 'نسخة رقمية تفاعلية من كتاب: مبارك بن سالم بن حميد المقبالي — سيرة علمية وآثار حافلة',
+        url: window.location.href
+      };
+      if (navigator.share) {
+        try { await navigator.share(shareData); } catch (e) {}
+      } else {
+        try {
+          await navigator.clipboard.writeText(window.location.href);
+          alert('تم نسخ رابط الصفحة للمشاركة.');
+        } catch (e) {
+          alert('يمكنك نسخ الرابط من شريط العنوان في المتصفح.');
+        }
+      }
+    });
+
+    // Lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    document.querySelectorAll('.lightbox-trigger').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxCaption.textContent = img.dataset.caption || img.alt || '';
+        lightbox.classList.add('open');
+      });
+    });
+
+    lightbox.addEventListener('click', () => {
+      lightbox.classList.remove('open');
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') lightbox.classList.remove('open');
+    });
+  </script>
+</body>
+</html>
